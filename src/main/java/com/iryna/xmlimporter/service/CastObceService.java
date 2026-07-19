@@ -40,7 +40,7 @@ public class CastObceService {
 
         CastObce castObce = castObceRepository.findByKodCastiObce(parsedKod)
                 .orElseThrow(() -> new InvalidObceDataException(
-                        "CastObce not found with kod=" + parsedKod));
+                        "CastObce  found with kod=" + parsedKod));
 
         castObceRepository.delete(castObce);
     }
