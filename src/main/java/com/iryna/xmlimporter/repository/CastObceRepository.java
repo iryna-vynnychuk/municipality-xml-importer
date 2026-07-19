@@ -8,6 +8,5 @@ import java.util.UUID;
 
 public interface CastObceRepository extends JpaRepository<CastObce, UUID> {
 
-    //List<CastObce> findByObec_KodObce(Integer kodObce);
     Optional<CastObce> findByKodCastiObce(Integer kodCastiObce);
 }
