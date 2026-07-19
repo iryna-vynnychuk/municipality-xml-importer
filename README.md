@@ -1,4 +1,4 @@
-## Municipality XML Importer ##
+## Municipality XML Importer MAIN ##
 Backend application for importing municipalities and their parts from XML (ZIP archive) into a PostgreSQL database.
 
 ### Purpose ###
